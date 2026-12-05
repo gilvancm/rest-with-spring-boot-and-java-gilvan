@@ -1,0 +1,3 @@
+br\com\gilvanmuniz\unitetests\mapper\ObjectMapperTests.class
+br\com\gilvanmuniz\StartupTests.class
+br\com\gilvanmuniz\unitetests\mapper\mocks\MockPerson.class
